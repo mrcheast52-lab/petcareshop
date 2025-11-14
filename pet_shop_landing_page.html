@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New York Pet Shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f8f8f8;
+        }
+        header {
+            background: #4caf50;
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 48px;
+        }
+        header p {
+            font-size: 18px;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 50px 0;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        /* Services */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .service-box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .service-box h3 {
+            margin-bottom: 10px;
+        }
+        /* Products */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .product-box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        /* Testimonials */
+        .testimonials {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .testimonial {
+            margin-bottom: 20px;
+        }
+        /* Contact */
+        form {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            background: #4caf50;
+            color: #fff;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            width: 100%;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #43a047;
+        }
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>New York Pet Shop</h1>
+    <p>Your trusted pet store for food, toys, accessories & grooming services</p>
+</header>
+
+<div class="container">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Pet Grooming</h3>
+            <p>Professional grooming for all pet breeds.</p>
+        </div>
+        <div class="service-box">
+            <h3>Pet Training</h3>
+            <p>Obedience training & behavior improvement.</p>
+        </div>
+        <div class="service-box">
+            <h3>Vet Consultation</h3>
+            <p>Expert health guidance for your pets.</p>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <h2>Popular Products</h2>
+    <div class="products">
+        <div class="product-box">
+            <h3>Organic Dog Food</h3>
+            <p>High-protein formula for active dogs.</p>
+        </div>
+        <div class="product-box">
+            <h3>Cat Toys</h3>
+            <p>Interactive toys for healthy play.</p>
+        </div>
+        <div class="product-box">
+            <h3>Bird Essentials</h3>
+            <p>Healthy seeds & cage accessories.</p>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonials">
+        <div class="testimonial">
+            <strong>Sarah M – Manhattan</strong>
+            <p>“Best grooming service! My dog looks amazing every time.”</p>
+        </div>
+        <div class="testimonial">
+            <strong>John D – Brooklyn</strong>
+            <p>“High-quality products and fast NYC delivery!”</p>
+        </div>
+        <div class="testimonial">
+            <strong>Emma R – Queens</strong>
+            <p>“Friendly staff and great pet care guidance.”</p>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2025 New York Pet Shop. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
